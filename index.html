@@ -1,1 +1,513 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مغامرات الجعبوق والجمبلياص — الجزء التاني: حرب القهوة</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@700;800&family=Bangers&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0b12;--cap:#ffd60a}
+*{box-sizing:border-box}
+body{margin:0;background:#efe3b8;font-family:Cairo,Tahoma,sans-serif;font-weight:800;color:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:20px 12px 40px}
+h1,h2{font-family:Lalezar,Cairo,sans-serif;font-weight:400;margin:0}
+.top{text-align:center;font-size:2rem;color:#ffd60a;text-shadow:3px 3px 0 var(--ink);margin-bottom:10px}
+.chap{display:inline-block;background:var(--cap);color:#000;border:4px solid #000;padding:0 16px;font-size:1.4rem;margin:20px 0;box-shadow:4px 4px 0 #000;transform:rotate(-1.5deg)}
+.chap.part{background:#6b3a1e;color:#fff;border-color:#fff;font-size:1.7rem}
+.panel{position:relative;height:auto;margin:0 0 50px;border:5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#1a1740;overflow:visible}
+.pic{position:relative;height:340px}
+@media(max-width:640px){.pic{height:300px}}
+.scene{position:absolute;inset:0;overflow:hidden}
+.vig{position:absolute;inset:0;background:radial-gradient(transparent 55%,rgba(0,0,0,.6));pointer-events:none;z-index:5}
+.ch{position:absolute;z-index:6;width:130px;height:260px}
+.ch svg{width:100%;height:100%;overflow:visible}
+@media(max-width:640px){.ch{width:100px;height:200px}}
+.adel{--suit:#17171f;--cape:#2b0b10;--skin:#c98e65;--hair:#14110f}
+.mazen{--suit:#d81e2a;--cape:#7a0b14;--skin:#c98e65;--hair:#2a120a}
+.girl{--suit:#ff5fa2;--cape:#8a2be2;--skin:#e8b58f;--hair:#2a120a}
+.vil{--suit:#16121c;--cape:#4a0d14;--skin:#b9a48f;--hair:#050505}
+.frs{--suit:#1f7a3a;--cape:#0d4a22;--skin:#d9a37c;--hair:#14110f}
+.ta{--suit:#ff5fa2;--cape:#ff5fa2;--skin:#e8b58f;--hair:#2a120a}
+.tb{--suit:#3a8bff;--cape:#3a8bff;--skin:#d9a37c;--hair:#14110f}
+.tc{--suit:#ffd60a;--cape:#ffd60a;--skin:#c98e65;--hair:#2a120a}
+.bob{animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(1deg)}}
+.shake{animation:shake 1.6s infinite}
+@keyframes shake{0%,70%,100%{transform:translate(0)}74%{transform:translate(-6px,4px)}78%{transform:translate(6px,-4px)}82%{transform:translate(-4px,-3px)}86%{transform:translate(3px,3px)}}
+.burst{position:absolute;z-index:8;width:180px;aspect-ratio:1;display:grid;place-items:center;background:#ffd60a;color:#b3121f;font-family:Lalezar;font-size:2.2rem;-webkit-text-stroke:2px #000;text-align:center;clip-path:polygon(50% 0,61% 15%,79% 9%,80% 28%,98% 35%,86% 50%,98% 65%,80% 72%,79% 91%,61% 85%,50% 100%,39% 85%,21% 91%,20% 72%,2% 65%,14% 50%,2% 35%,20% 28%,21% 9%,39% 15%);animation:hit 1.6s infinite}
+@keyframes hit{0%,66%{transform:scale(0) rotate(-20deg);opacity:0}72%{transform:scale(1.3) rotate(6deg);opacity:1}88%{transform:scale(1) rotate(-4deg);opacity:1}100%{opacity:0;transform:scale(1.5)}}
+.flash{position:absolute;inset:0;z-index:7;background:#fff;opacity:0;animation:fl 1.6s infinite}
+@keyframes fl{0%,70%{opacity:0}72%{opacity:.85}80%,100%{opacity:0}}
+.s1{background:linear-gradient(#0a0630,#3b1366 55%,#d4532b)}
+.s2{background:linear-gradient(#05050f,#1b1f3a)}
+.s7{background:linear-gradient(#1b5ee6,#7fd3ff 70%,#ffe29a)}
+.s8{background:linear-gradient(#4a2c1a,#1a0d06)}
+.ctr{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(#8a5a35,#5a3a20);border-top:5px solid #2b180d}
+.cupr{position:absolute;top:10%;left:0;right:0;text-align:center;font-size:2rem;letter-spacing:10px;opacity:.7}
+.stm{position:absolute;bottom:32%;font-style:normal;font-size:1.8rem;color:rgba(255,255,255,.7);animation:stm 2.6s ease-in infinite}
+@keyframes stm{0%{opacity:0;transform:translateY(0)}30%{opacity:.8}100%{opacity:0;transform:translateY(-100px) scale(1.5)}}
+.spd{position:absolute;inset:-40%;opacity:.2;background:repeating-conic-gradient(from 0deg at 50% 60%,#fff 0 1deg,transparent 1deg 6deg);animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rain{position:absolute;inset:-30% -10% 0;opacity:.6;background:repeating-linear-gradient(105deg,rgba(200,220,255,.5) 0 2px,transparent 2px 20px);animation:rn .5s linear infinite}
+@keyframes rn{to{transform:translate(-40px,60px)}}
+.talk{padding:10px;background:#12102b;border-top:4px solid #000;text-align:center}
+.nar{background:var(--cap);color:#000;padding:2px 12px;border:3px solid #000;display:inline-block;font-size:.95rem}
+.ctl{margin-top:8px;display:flex;gap:8px;justify-content:center}
+.ctl button{background:#ffd60a;color:#000;border:2px solid #000;padding:2px 12px;font:800 .9rem Cairo,sans-serif;border-radius:8px;cursor:pointer}
+.ctl button:disabled{opacity:.35}
+.bub{position:absolute;z-index:9;background:#fff;color:#000;border:3px solid #000;border-radius:14px;padding:5px 10px;font-size:.9rem;line-height:1.5;opacity:0;transition:opacity .3s,transform .3s;transform:scale(.7);max-width:60%}
+.bub.show{opacity:1;transform:scale(1)}
+.bub b{display:block;width:max-content;margin:0 auto 2px;font-size:.9em;padding:0 8px;border-radius:8px;color:#fff;font-family:Lalezar}
+.sa{inset-inline-start:2%;bottom:12px;width:min(40vw,180px)}
+.sm{inset-inline-end:2%;bottom:12px;width:min(40vw,180px)}
+.so{left:50%;transform:translateX(-50%);bottom:12px;width:min(45vw,200px)}
+.endch{text-align:center;margin:-20px 0 30px}
+.endch span{background:#000;color:#fff;padding:4px 14px;border:3px solid #fff;font-family:Lalezar;font-size:1.2rem;display:inline-block}
+.credit{text-align:center;color:#fff;background:#0b0a16;padding:30px;border:5px solid #fff;margin:30px 0;box-shadow:8px 8px 0 #ff2a2a}
+.credit h2{font-family:Bangers,Impact;font-size:clamp(2rem,10vw,4rem);color:#ff2a2a;-webkit-text-stroke:2px #fff;margin:0}
+.credit p{color:#ffd60a;font-size:1.2rem;margin:8px 0}
+.note{text-align:center;opacity:.7;font-size:.85rem;color:#000}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 30%,#8a3dff,#1d0b45);color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px;transition:all .7s ease}
+#intro.hide{opacity:0;visibility:hidden;transform:scale(0);border-radius:50%}
+#intro h1{font-family:Lalezar;font-size:clamp(2rem,10vw,4rem);color:#ffd60a;-webkit-text-stroke:2px #000;text-shadow:4px 4px 0 #000;margin:0}
+#intro h2{font-family:Lalezar;font-size:clamp(1.3rem,7vw,2.5rem);margin:10px 0;background:#000;padding:0 16px;border:3px solid #fff}
+#intro p{max-width:500px;font-size:.95rem}
+#intro button{margin-top:20px;background:#fff;color:#000;border:3px solid #000;padding:4px 20px;font:800 1rem Cairo,sans-serif;border-radius:12px;cursor:pointer}
+#ov{position:fixed;inset:0;z-index:90;display:none;background:rgba(0,0,0,.92);padding:20px;overflow:auto}
+#ov.open{display:flex;align-items:center;justify-content:center}
+#ovb{background:#fff;color:#000;padding:20px 24px;max-width:520px;width:100%;border:5px solid #000;border-radius:12px;max-height:90vh;overflow:auto}
+#ovb h3{font-family:Lalezar;color:#c13bff;margin:0 0 10px;font-size:1.5rem}
+#ovb p{margin:6px 0;font-size:.95rem;line-height:1.6}
+#ovb .go{margin-top:16px;background:#000;color:#fff;border:3px solid #000;padding:4px 16px;font:800 1rem Cairo,sans-serif;border-radius:10px;cursor:pointer;width:100%}
+#snb{position:fixed;left:10px;bottom:10px;z-index:80;width:42px;height:42px;border-radius:50%;background:#ffd60a;border:3px solid #000;font-size:1.2rem;cursor:pointer}
+</style>
+</head>
+<body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="pa" viewBox="0 0 100 200">
+ <path class="cape" d="M28 52 L72 52 L92 150 L8 150Z" fill="var(--cape)" stroke="#000" stroke-width="3"/>
+ <rect x="26" y="50" width="48" height="84" rx="12" fill="var(--suit)" stroke="#000" stroke-width="3"/>
+ <path d="M26 58 L8 110 M74 58 L92 110" stroke="var(--suit)" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="8" cy="112" r="7" fill="var(--skin)" stroke="#000" stroke-width="2"/>
+ <circle cx="92" cy="112" r="7" fill="var(--skin)" stroke="#000" stroke-width="2"/>
+ <rect x="36" y="130" width="12" height="62" rx="4" fill="#000"/>
+ <rect x="52" y="130" width="12" height="62" rx="4" fill="#000"/>
+ <circle cx="50" cy="30" r="22" fill="var(--skin)" stroke="#000" stroke-width="3"/>
+ <path d="M28 28 Q30 6 50 6 Q72 6 72 28 Q60 16 28 28Z" fill="var(--hair)"/>
+ <circle cx="40" cy="34" r="3" fill="#fff"/><circle cx="60" cy="34" r="3" fill="#fff"/>
+ <path d="M40 45 Q50 40 60 45" fill="none" stroke="#000" stroke-width="3"/>
+</symbol>
+<symbol id="pg" viewBox="0 0 100 200">
+ <use href="#pa"/>
+ <g fill="var(--hair)" stroke="#000" stroke-width="2.5">
+  <circle cx="50" cy="5" r="8"/><circle cx="35" cy="8" r="8"/><circle cx="65" cy="8" r="8"/>
+  <circle cx="23" cy="20" r="8"/><circle cx="77" cy="20" r="8"/><circle cx="20" cy="40" r="8"/><circle cx="80" cy="40" r="8"/>
+ </g>
+</symbol>
+<symbol id="pb" viewBox="0 0 100 200">
+ <path class="cape" d="M28 52 L72 52 L92 150 L8 150Z" fill="var(--cape)" stroke="#000" stroke-width="3"/>
+ <rect x="26" y="50" width="48" height="84" rx="10" fill="var(--suit)" stroke="#000" stroke-width="3"/>
+ <path d="M26 58 L8 110 M74 58 L92 110" stroke="var(--suit)" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="8" cy="112" r="7" fill="var(--skin)" stroke="#000" stroke-width="2"/>
+ <circle cx="92" cy="112" r="7" fill="var(--skin)" stroke="#000" stroke-width="2"/>
+ <rect x="36" y="130" width="12" height="62" rx="4" fill="#000"/>
+ <rect x="52" y="130" width="12" height="62" rx="4" fill="#000"/>
+ <circle cx="50" cy="30" r="22" fill="var(--skin)" stroke="#000" stroke-width="3"/>
+ <ellipse cx="40" cy="14" rx="9" ry="4" fill="#fff" opacity=".8"/>
+ <circle cx="41" cy="33" r="3" fill="#fff"/><circle cx="59" cy="33" r="3" fill="#fff"/>
+ <circle cx="41" cy="33" r="1.5" fill="#000"/><circle cx="59" cy="33" r="1.5" fill="#000"/>
+ <path d="M38 44 Q50 40 62 44 Q50 48 38 44Z" fill="#000"/>
+</symbol>
+<symbol id="pi" viewBox="0 0 100 200">
+ <rect x="26" y="50" width="48" height="84" rx="12" fill="#aeb7c2" stroke="#000" stroke-width="3"/>
+ <path d="M26 58 L8 108 M74 58 L92 108" stroke="#8b95a1" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="8" cy="110" r="7" fill="#6b7480" stroke="#000" stroke-width="2"/>
+ <circle cx="92" cy="110" r="7" fill="#6b7480" stroke="#000" stroke-width="2"/>
+ <rect x="36" y="130" width="12" height="60" rx="4" fill="#2a2f36"/>
+ <rect x="52" y="130" width="12" height="60" rx="4" fill="#2a2f36"/>
+ <circle cx="50" cy="30" r="22" fill="#f1c9a5" stroke="#000" stroke-width="3"/>
+ <path d="M26 36 Q22 2 50 4 Q78 2 74 36 L74 58 L64 58 L64 30 Q50 18 36 30 L36 58 L26 58Z" fill="#14110f"/>
+ <rect x="28" y="14" width="44" height="7" rx="3" fill="#c7ced6"/>
+ <circle cx="42" cy="34" r="2.5" fill="#000"/><circle cx="58" cy="34" r="2.5" fill="#000"/>
+</symbol>
+<symbol id="pj" viewBox="0 0 100 200">
+ <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6ad5"/><stop offset=".5" stop-color="#b072ff"/><stop offset="1" stop-color="#5fd0ff"/></linearGradient></defs>
+ <rect x="26" y="50" width="48" height="84" rx="12" fill="url(#gg)" stroke="#000" stroke-width="3"/>
+ <path d="M26 58 L8 108 M74 58 L92 108" stroke="#b072ff" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="8" cy="110" r="7" fill="#f1c9a5" stroke="#000" stroke-width="2"/>
+ <circle cx="92" cy="110" r="7" fill="#f1c9a5" stroke="#000" stroke-width="2"/>
+ <rect x="36" y="130" width="12" height="60" rx="4" fill="url(#gg)"/>
+ <rect x="52" y="130" width="12" height="60" rx="4" fill="url(#gg)"/>
+ <circle cx="50" cy="30" r="22" fill="#f1c9a5" stroke="#000" stroke-width="3"/>
+ <path d="M24 30 Q22 2 50 3 Q78 2 76 30 L86 80 Q70 90 66 70 L66 34 Q50 20 34 34 L34 70 Q30 90 14 80Z" fill="#ff7ad9"/>
+ <circle cx="42" cy="34" r="2.5" fill="#000"/><circle cx="58" cy="34" r="2.5" fill="#000"/>
+</symbol>
+</svg>
+
+<div id="intro">
+  <h1>مغامرات</h1>
+  <h2>الجعبوق والجمبلياص</h2>
+  <p>الجزء التاني: حرب القهوة ☕<br>١٠ فصول... وحكاية بتبدأ</p>
+  <p style="font-size:.85rem;opacity:.85">🔊 المس الشاشة مرة لتشغيل الصوت والموسيقى</p>
+  <button onclick="startShow()">ابدأ ▶</button>
+</div>
+
+<main class="wrap">
+  <h1 class="top">مغامرات الجعبوق والجمبلياص</h1>
+  <div style="text-align:center"><h2 class="chap part">الجزء التاني: حرب القهوة ☕</h2></div>
+
+  <!-- فصل 1 -->
+  <div class="chw" data-ch="1" style="text-align:center"><h2 class="chap">الفصل 1: قاعدين على القهوة</h2></div>
+
+  <section class="panel" data-c="1" data-m="cg">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕☕☕</div><i class="stm" style="left:15%">♨</i><i class="stm" style="left:55%;animation-delay:.8s">♨</i></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0;animation-delay:-1s"><svg><use href="#pb"/></svg></div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>شاي بالنعناع وقهوة سادة... وبعد كده هنام.</div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>وأنا ساندوتش فول وفلافل... والحساب على الجعبوق.</div>
+    </div>
+    <div class="talk"><span class="nar">الساعة ١٠ بالليل... قهوة السكة الحديد</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="1" data-m="cg">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕☕☕</div></div>
+      <div class="vig"></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>الحديدي بعتتلي رسالة: "تمام"... يعني بتحبني!</div>
+      <div class="bub so"><b style="background:#e0409a">البديلة</b>عند ناس "تمام" بتساوي قصيدة غزل.</div>
+    </div>
+    <div class="talk"><span class="nar">الجمبلياص بيبص في موبايله</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="1" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕☕☕</div><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch frs bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="burst">طااخ!</div>
+    </div>
+    <div class="talk"><span class="nar">فريسكا دخل... وخطف الجمبلياص!</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="1"><span>انتهى الفصل 1</span></div>
+
+  <!-- فصل 2 -->
+  <div class="chw" data-ch="2" style="text-align:center"><h2 class="chap">الفصل 2: مطاردة بين الترابيزات</h2></div>
+
+  <section class="panel" data-c="2" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕☕☕</div><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="burst">فتّ!<br>جري!</div>
+    </div>
+    <div class="talk"><span class="nar">المطاردة بتبدأ بين الترابيزات</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="2" data-m="cbg">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕☕☕</div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>أنا بكون عصبي من غير قهوة... هات فنجان!</div>
+      <div class="bub so"><b style="background:#e0409a">البديلة</b>اتبعوني! أنا أعرف كل ترابيزة!</div>
+    </div>
+    <div class="talk"><span class="nar">البديلة بتفتكر كل ركن في القهوة</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="2"><span>انتهى الفصل 2</span></div>
+
+  <!-- فصل 3 -->
+  <div class="chw" data-ch="3" style="text-align:center"><h2 class="chap">الفصل 3: على أسطح القهوة</h2></div>
+
+  <section class="panel" data-c="3" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s7"><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch frs bob" style="left:calc(50% - 65px);bottom:10%"><svg><use href="#pb"/></svg></div>
+      <div class="burst">فووووش!</div>
+    </div>
+    <div class="talk"><span class="nar">معركة في السما فوق القهوة</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="3" data-m="kg">
+    <div class="pic">
+      <div class="scene s7"><div class="rain"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>لو وقعت... ورّثوا الساندوتش بتاعي للحديدي.</div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>إنت تقيل أصلاً... متقولش كده!</div>
+    </div>
+    <div class="talk"><span class="nar">الجعبوق مسك الجمبلياص بإيد واحدة!</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="3"><span>انتهى الفصل 3</span></div>
+
+  <!-- فصل 4 -->
+  <div class="chw" data-ch="4" style="text-align:center"><h2 class="chap">الفصل 4: حديد وجليتر</h2></div>
+
+  <section class="panel" data-c="4" data-m="g">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch girl bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pi"/></svg></div>
+      <div class="ch girl bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pj"/></svg></div>
+      <div class="bub so"><b style="background:#7b8794">الحديدي</b>وصلني خبر إن حد خطف حبي... أقصد صاحبنا!</div>
+      <div class="bub so"><b style="background:#c13bff">جليتر</b>وأنا جبت جليتر... كمية تكفي حي كامل!</div>
+    </div>
+    <div class="talk"><span class="nar">الحديدي وجليتر نازلين من العربية</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="4" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s8"><div class="ctr"></div><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch girl bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pj"/></svg></div>
+      <div class="burst">جليتر!</div>
+    </div>
+    <div class="talk"><span class="nar">ضربة اليونيكورن الجليتر... نسفت الصبيان!</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="4"><span>انتهى الفصل 4</span></div>
+
+  <!-- فصل 5 -->
+  <div class="chw" data-ch="5" style="text-align:center"><h2 class="chap">الفصل 5: الأسطى مزاج</h2></div>
+
+  <section class="panel" data-c="5" data-m="kg">
+    <div class="pic">
+      <div class="scene s2"><div class="rain"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>لو مت... قولوا للحديدي إني كنت بحبها.</div>
+    </div>
+    <div class="talk"><span class="nar">الجمبلياص مربوط وسط الشوالات</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="5" data-m="rg">
+    <div class="pic">
+      <div class="scene s2"><div class="rain"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="bub so"><b style="background:#6b3a1e">الأسطى مزاج</b>الجمبلياص أكل ٤٠ ساندوتش ببلاش!</div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>أربعين؟!</div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>كان في عرض!</div>
+    </div>
+    <div class="talk"><span class="nar">الأسطى مزاج ظهر في الضلمة</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="5"><span>انتهى الفصل 5</span></div>
+
+  <!-- فصل 6 -->
+  <div class="chw" data-ch="6" style="text-align:center"><h2 class="chap">الفصل 6: سر علبة البُن</h2></div>
+
+  <section class="panel" data-c="6" data-m="g">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="ch girl bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pi"/></svg></div>
+      <div class="bub so"><b style="background:#7b8794">الحديدي</b>العلبة دي مش بُن... دي قلب مفتوح!</div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>أنا حر! هتجوز!</div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>آه يا خ**!</div>
+    </div>
+    <div class="talk"><span class="nar">علبة البُن جواها خاتم ذهب!</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="6"><span>انتهى الفصل 6</span></div>
+
+  <!-- فصل 7 -->
+  <div class="chw" data-ch="7" style="text-align:center"><h2 class="chap">الفصل 7: فريسكا بيرجع</h2></div>
+
+  <section class="panel" data-c="7" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s8"><div class="ctr"></div><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch frs bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="burst">طخ!</div>
+    </div>
+    <div class="talk"><span class="nar">فريسكا رجع بالعصابة بتاعته</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="7" data-m="fg">
+    <div class="pic">
+      <div class="lay shake"></div>
+      <div class="scene s7"><div class="spd"></div></div>
+      <div class="vig"></div>
+      <div class="flash"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="burst">فوووووش!</div>
+    </div>
+    <div class="talk"><span class="nar">معركة القهوة الكبرى</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="7"><span>انتهى الفصل 7</span></div>
+
+  <!-- فصل 8 -->
+  <div class="chw" data-ch="8" style="text-align:center"><h2 class="chap">الفصل 8: ليلة الحنة</h2></div>
+
+  <section class="panel" data-c="8" data-m="g">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch girl bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pj"/></svg></div>
+      <div class="ch girl bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pi"/></svg></div>
+      <div class="bub so"><b style="background:#e0409a">البديلة</b>أنا بديلة العروسة... وبديلة الرقاصة كمان!</div>
+      <div class="bub so"><b style="background:#c13bff">جليتر</b>وأنا هجيب جليتر لليلة الحنة!</div>
+    </div>
+    <div class="talk"><span class="nar">ليلة الحنة في القهوة</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="8"><span>انتهى الفصل 8</span></div>
+
+  <!-- فصل 9 -->
+  <div class="chw" data-ch="9" style="text-align:center"><h2 class="chap">الفصل 9: الفرح</h2></div>
+
+  <section class="panel" data-c="9" data-m="g">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="inset-inline-start:0;bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="ch girl bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pi"/></svg></div>
+      <div class="bub so"><b style="background:#6b3a1e">الأسطى مزاج</b>خصم ٥٠٪ للفرح!</div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>آه يا خ**... ده هيخلص القهوة كلها!</div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>أنا موافق... على ٣٩ ساندوتش!</div>
+    </div>
+    <div class="talk"><span class="nar">الفرح في القهوة</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="9"><span>انتهى الفصل 9</span></div>
+
+  <!-- فصل 10 -->
+  <div class="chw" data-ch="10" style="text-align:center"><h2 class="chap">الفصل 10: صافرة القطر</h2></div>
+
+  <section class="panel" data-c="10" data-m="kg">
+    <div class="pic">
+      <div class="scene s2"><div class="rain"></div></div>
+      <div class="vig"></div>
+      <div class="ch mazen bob" style="inset-inline-end:0;bottom:0"><svg><use href="#pb"/></svg></div>
+      <div class="ch girl bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pi"/></svg></div>
+      <div class="bub so"><b style="background:#7b8794">الحديدي</b>القطر بيصفر... شهر عسل في الإسكندرية!</div>
+      <div class="bub sm"><b style="background:#d81e2a">الجمبلياص</b>وأنا هجيب ساندوتشات للسفر!</div>
+    </div>
+    <div class="talk"><span class="nar">صافرة القطر</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <section class="panel" data-c="10" data-m="g">
+    <div class="pic">
+      <div class="scene s8"><div class="ctr"></div><div class="cupr">☕☕☕</div></div>
+      <div class="vig"></div>
+      <div class="ch adel bob" style="left:calc(50% - 65px);bottom:0"><svg><use href="#pa"/></svg></div>
+      <div class="bub sa"><b style="background:#14110f">الجعبوق</b>قعدت لوحدي في القهوة... بس الدنيا لسه فيها حكايات.</div>
+    </div>
+    <div class="talk"><span class="nar">الجعبوق لوحده في القهوة... والجزء التالت قريب!</span><div class="ctl"><button class="pv">◀</button><span class="ct"></span><button class="nx">▶</button></div></div>
+  </section>
+
+  <div class="endch" data-ch="10"><span>انتهى الفصل 10</span></div>
+
+  <div style="text-align:center">
+    <h2 class="chap">نهاية الجزء التاني ☕</h2>
+    <p style="color:#000">وصافرة قطر جديدة بتنادي من بعيد... والجزء التالت قريب!</p>
+  </div>
+
+  <section class="credit" id="cr">
+    <h2>THE END</h2>
+    <p>The website was designed by</p>
+    <p style="font-family:Lalezar;font-size:2rem;color:#fff;-webkit-text-stroke:2px #000">Adel Jamal</p>
+    <p style="font-family:Lalezar;font-size:2rem;color:#fff;-webkit-text-stroke:2px #000">Mazen</p>
+  </section>
+  <p class="note">القصة خيالية بالكامل، والأشرار شخصيات متخيلة، وأي تشابه غير مقصود.</p>
+</main>
+
+<div id="ov">
+  <div id="ovb">
+    <h3 id="ovh">نهاية الفصل</h3>
+    <div id="ovc"></div>
+    <button class="go" onclick="closeOv()">المس للمتابعة</button>
+  </div>
+</div>
+
+<button id="snb" aria-label="الصوت">🔊</button>
+
+<script>
+var AC=null,OUT=null,mute=false;
+function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)();OUT=AC.createGain();OUT.gain.value=.6;var c=AC.createDynamicsCompressor();OUT.connect(c);c.connect(AC.destination)}catch(e){AC=null}}if(AC&&AC.state!=='running'){try{AC.resume()}catch(e){}}return !!AC&&AC.state==='running'}
+function T(a,b,du,ty,v,dl){var t=AC.currentTime+(dl||0),o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.setValueAtTime(a,t);o.frequency.exponentialRampToValueAtTime(Math.max(1,b),t+du);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+du);o.connect(g);g.connect(OUT);o.start(t);o.stop(t+du+.05)}
+function N(du,fl,ty,v,dl,f2){var t=AC.currentTime+(dl||0),n=Math.floor(AC.sampleRate*du),b=AC.createBuffer(1,n,AC.sampleRate),a=b.getChannelData(0),k;for(k=0;k<n;k++)a[k]=Math.random()*2-1;var s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=b;f.type=ty;f.frequency.setValueAtTime(fl,t);if(f2)f.frequency.exponentialRampToValueAtTime(f2,t+du);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+du);s.connect(f);f.connect(g);g.connect(OUT);s.start(t)}
+var SND={
+boom:function(){T(110,30,.7,'sine',1);N(.5,400,'lowpass',.7,0,60)},
+punch:function(){N(.09,2500,'highpass',.8);T(220,60,.14,'square',.45)},
+slam:function(){T(90,25,.5,'sine',1);N(.12,1800,'bandpass',.9)},
+pop:function(){T(520,880,.08,'sine',.18)},
+zing:function(){T(1200,2600,.25,'sine',.15)},
+gong:function(){T(150,140,1.6,'sine',.7);T(300,290,1.2,'sine',.3)},
+shisha:function(){for(var k=0;k<8;k++){N(.18,180+Math.random()*120,'lowpass',.35,k*.11,90);T(70,55,.12,'sine',.18,k*.11)}},
+zeeka:function(){var w=[{t:0,f:180,d:.35},{t:.4,f:200,d:.3},{t:.78,f:170,d:.4},{t:1.25,f:190,d:.35},{t:1.68,f:160,d:.3},{t:2.05,f:200,d:.55}];for(var k=0;k<w.length;k++){var x=w[k];T(x.f,x.f*.7,x.d,'sawtooth',.35,x.t);T(x.f*2,x.f*1.4,x.d,'triangle',.18,x.t)}},
+cup:function(){T(2400,2300,.6,'sine',.15);T(3100,3000,.5,'sine',.1,.05);T(1800,1700,.4,'triangle',.08,.1)},
+crowd:function(){for(var k=0;k<10;k++)T(200+Math.random()*400,150+Math.random()*200,.3+Math.random()*.4,'sawtooth',.06,k*.08)}
+};
+function snd(n){if(mute||!ac())return;try{SND[n]()}catch(e){}}
+var sb=document.getElementById('snb');
+sb.onclick=function(e){e.stopPropagation();if(!AC||AC.state!=='running'){ac();return}mute=!mute;sb.textContent=mute?'🔇':'🔊';snd('pop')};
+document.addEventListener('pointerdown',function(){ac()},{passive:true});
+document.addEventListener('keydown',function(){ac()},{passive:true});
+
+var P=[].slice.call(document.querySelectorAll('.panel'));
+P.forEach(function(p){p._b=[].slice.call(p.querySelectorAll('.bub'));p._i=-1;p._on=false;var c=p.querySelector('.ctl');if(c){c.querySelector('.pv').onclick=function(){show(p,p._i-1)};c.querySelector('.nx').onclick=function(){show(p,p._i>=p._b.length-1?0:p._i+1)}}});
+function show(p,k){var n=p._b.length;if(!n)return;k=Math.max(0,Math.min(n-1,k));p._i=k;p._b.forEach(function(b,j){b.classList.toggle('show',j===k)});var c=p.querySelector('.ctl');if(c){c.querySelector('.ct').textContent=(k+1)+'/'+n;c.querySelector('.pv').disabled=k<=0;c.querySelector('.nx').textContent=k>=n-1?'↻':'▶'}snd('pop')}
+
+var shown={},seen={};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var p=e.target;if(e.isIntersecting){p.classList.add('on');seen[p.getAttribute('data-c')]=1;if(p._i<0)show(p,0);var m=p.getAttribute('data-m')||'';if(m.indexOf('c')>=0){setTimeout(function(){snd('shisha')},400);setTimeout(function(){snd('crowd')},1800);setTimeout(function(){snd('cup')},2800)}if(m.indexOf('g')>=0&&p.getAttribute('data-c')==='1'){setTimeout(function(){snd('zeeka')},1500)}if(m.indexOf('f')>=0){setTimeout(function(){snd('punch')},600);setTimeout(function(){snd('boom')},700)}if(m.indexOf('r')>=0){setTimeout(function(){snd('slam')},800)}if(m.indexOf('k')>=0){setTimeout(function(){snd('slam')},500)}}}},{threshold:.25});
+P.forEach(function(p){io.observe(p)});
+
+var OV=document.getElementById('ov');
+function openOv(n){var t=document.getElementById('t'+n);document.getElementById('ovh').textContent='نهاية الفصل '+n;document.getElementById('ovc').innerHTML=t?t.innerHTML:'<p>انتهى الفصل '+n+'</p>';OV.classList.add('open');snd('gong')}
+function closeOv(){OV.classList.remove('open')}
+OV.onclick=function(e){if(e.target===OV||e.target.classList.contains('go'))closeOv()};
+
+var H=[].slice.call(document.querySelectorAll('.chw'));
+var ho=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var n=x.target.getAttribute('data-ch');if(!n||shown[n])return;if(!seen[n])return;shown[n]=1;if(x.boundingClientRect.top<window.innerHeight*.4)return;openOv(n)})},{threshold:0});
+H.forEach(function(h){ho.observe(h)});
+
+function startShow(){document.getElementById('intro').classList.add('hide');setTimeout(function(){document.getElementById('intro').style.display='none'},700);ac();setTimeout(function(){snd('slam')},300)}
+
+setTimeout(function(){if(!document.getElementById('intro').classList.contains('hide'))document.getElementById('intro').classList.remove('hide')},5000);
+
+var cr=document.getElementById('cr');
+if(cr)new IntersectionObserver(function(es,o){es.forEach(function(x){if(x.isIntersecting){snd('gong');setTimeout(function(){snd('boom')},500);o.disconnect()}})},{threshold:.4}).observe(cr);
+</script>
+
+<template id="t1"><p>قاعدين على القهوة، وفريسكا الأقرع دخل وخطف الجمبلياص على كتفه.</p><p>الجاي: مطاردة بين الترابيزات!</p></template>
+<template id="t2"><p>مطاردة بين الشيش، والصبيان بالصواني، والجعبوق شرب قهوة سادة وطار.</p><p>الجاي: على أسطح القهوة!</p></template>
+<template id="t3"><p>مطاردة على الأسطح، ومعركة في السما، والجعبوق مسك الجمبلياص بإيد واحدة.</p><p>الجاي: حديد وجليتر!</p></template>
+<template id="t4"><p>الحديدي وجليتر وصلوا، والبديلة اتقال لها "إنتي بديلة زي ما إنتي"، وضربة اليونيكورن الجليتر نسفت الصبيان.</p><p>الجاي: الأسطى مزاج!</p></template>
+<template id="t5"><p>الأسطى مزاج طلع صاحب القهوة، والجمبلياص كان واكل ٤٠ ساندوتش، والحديدي ادّته خاتم في علبة بُن.</p><p>الجاي: سر علبة البُن!</p></template>
+<template id="t6"><p>الجمبلياص فتح علبة البُن ولقى خاتم، والحديدي طلبت منه يتجوزها، والجعبوق قال "آه يا خ**".</p><p>الجاي: فريسكا بيرجع!</p></template>
+<template id="t7"><p>فريسكا رجع يتحدى، والجعبوق طار والجمبلياص رد الضربات، والقهوة بقت ساحة معركة.</p><p>الجاي: ليلة الحنة!</p></template>
+<template id="t8"><p>ليلة الحنة، البديلة أخدت دور البطولة، وجليتر رشت جليتر على القهوة كلها، والجعبوق طار تاني.</p><p>الجاي: الفرح!</p></template>
+<template id="t9"><p>الفرح في القهوة، الأسطى مزاج عمل خصم ٥٠٪، والحديدي وافقت بشرط إن الجمبلياص يبطل ٤٠ ساندوتش.</p><p>الجاي: صافرة القطر!</p></template>
+<template id="t10"><p>صافرة القطر، الجمبلياص والحديدي مسافرين شهر عسل، والجعبوق قعد لوحده في القهوة.</p><p>النهاية... الجزء التالت قريب!</p></template>
+
+</body>
+</html>
